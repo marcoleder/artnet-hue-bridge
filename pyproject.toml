@@ -1,0 +1,9 @@
+[project]
+name = "td-hue"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hue-entertainment-pykit>=0.9.4",
+]
